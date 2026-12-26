@@ -1,59 +1,64 @@
-# Data Visualization Exercises
+# Data Visualization: World Happiness Report 2023
 
-A collection of notebook-based exercises for exploring data and communicating findings through visualisations.
+An exploratory data-visualisation project using the 2023 World Happiness Report dataset. The notebook examines country-level happiness scores and compares selected regional indicators through interactive charts.
 
-## Project contents
+## Research and visualisations
 
-- `DATAVIZ-EXERCISE 1.ipynb` — the current notebook available in the repository.
-- `Dataviz-Exercises/` — an additional repository entry; inspect this item in GitHub before relying on it as a folder of exercises.
+The notebook currently includes:
 
-## Goals
+1. **Country happiness ranking** — an interactive horizontal bar chart comparing reported Ladder Scores across countries.
+2. **Happiness gap** — a comparison of the highest- and lowest-scoring countries, with the dataset-wide average shown as a reference.
+3. **Selected regional indicators** — grouped comparisons of average logged GDP per capita and freedom to make life choices for a defined selection of countries grouped into regions.
 
-The exercises are intended to practise a complete visual analysis workflow:
+The regional chart covers only the countries explicitly mapped in the notebook. It should not be interpreted as a complete or official regional classification.
 
-- Load and inspect a dataset.
-- Clean and prepare data for analysis.
-- Choose charts that match the question and data type.
-- Label charts clearly and communicate the main observations.
-- Interpret visual patterns without claiming unsupported conclusions.
+## Dataset
 
-The exact datasets, chart types, and findings should be described alongside the relevant notebook cells after the notebook has been reviewed.
+The notebook uses the [World Happiness Report 2023 dataset on Kaggle](https://www.kaggle.com/datasets/ajaypalsinghlo/world-happiness-report-2023).
+
+Download `WHR2023.csv` and place it in a local `data/` folder, or attach the dataset in Kaggle Notebooks. The notebook also supports the `WORLD_HAPPINESS_DATA_PATH` environment variable for a custom file location.
+
+## Repository contents
+
+- `DATAVIZ-EXERCISE 1.ipynb` — data exploration and interactive Plotly visualisations.
+- `requirements.txt` — Python dependencies.
+- `.gitignore` — excludes local datasets, environments, and generated files.
 
 ## Setup
 
 Python 3.10 or newer is recommended.
 
-Create and activate a virtual environment:
-
 ```bash
 python -m venv .venv
 ```
 
+Activate the environment:
+
 - Windows: `.venv\\Scripts\\activate`
 - macOS/Linux: `source .venv/bin/activate`
 
-Install dependencies:
+Install dependencies and launch Jupyter:
 
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
-```
-
-Start Jupyter:
-
-```bash
 jupyter lab
 ```
 
-Open `DATAVIZ-EXERCISE 1.ipynb` and run its cells in order. If the notebook uses an external dataset, follow the dataset and file-path instructions inside the notebook.
+Open `DATAVIZ-EXERCISE 1.ipynb` and run the cells in order.
 
-## Recommended presentation improvements
+## Interpretation notes
 
-For each exercise, document the dataset source, the question being investigated, why the chart type was selected, and the main insight. Add exported chart images or screenshots only after checking that they are readable and accurately represent the notebook output.
+- Ladder Score is the happiness measure used in the source dataset; it should not be described as a direct measure of every aspect of wellbeing.
+- Regional comparisons are descriptive averages, not evidence that one factor causes happiness.
+- The notebook's country groupings are manually defined for this exercise and may not match an official statistical regional scheme.
 
-## Current limitations
+## Future improvements
 
-This repository currently contains a notebook and a minimal project description. The notebook should be reviewed to confirm its exact dependencies, datasets, visualisation libraries, and findings before this README is made more specific.
+- Add a reproducible country-to-region mapping with a cited classification source.
+- Include missing-value and data-quality checks before plotting.
+- Add a concise written insight below each chart.
+- Export selected interactive charts to an `outputs/` folder after verifying them.
 
 ## Author
 
