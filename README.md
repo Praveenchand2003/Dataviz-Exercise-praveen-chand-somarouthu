@@ -1,3 +1,5 @@
+[![Validate notebooks](https://github.com/Praveenchand2003/Dataviz-Exercise-praveen-chand-somarouthu/actions/workflows/validate-notebooks.yml/badge.svg)](https://github.com/Praveenchand2003/Dataviz-Exercise-praveen-chand-somarouthu/actions/workflows/validate-notebooks.yml)
+
 # Data Visualization: World Happiness Report 2023
 
 An exploratory data-visualisation project using the 2023 World Happiness Report dataset. The notebook examines country-level happiness scores and compares selected regional indicators through interactive charts.
@@ -63,3 +65,7 @@ Open `DATAVIZ-EXERCISE 1.ipynb` and run the cells in order.
 ## Author
 
 **Praveen Chand Somarouthu**
+
+## Notebook validation
+
+Run `python scripts/validate_notebooks.py` to check notebook JSON and Python cell syntax locally. GitHub Actions runs the same check on pushes and pull requests.
